@@ -6090,7 +6090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "010a5a7b-0f10-4061-8c4d-caedb0611ac9")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR010"
 			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -6148,7 +6148,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6310,7 +6310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a41fc74-adf9-456b-81ae-5f8835a72e95")
-		(property "Reference" "#FLG"
+		(property "Reference" "#FLG03"
 			(at 96.52 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -6368,7 +6368,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#FLG")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -6386,7 +6386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d18494b-f832-4b4a-b6da-b0bbeb4a4421")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR04"
 			(at 50.8 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6444,7 +6444,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6461,7 +6461,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0daf0005-4465-4d08-bff8-b9cb86ba288b")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR015"
 			(at 148.59 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6519,7 +6519,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6843,7 +6843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15d5d570-8da8-4a4b-98de-f4a455aa2cb1")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR014"
 			(at 110.49 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6901,7 +6901,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -6919,7 +6919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "167adaba-ca78-42ca-8fc0-f8d156497a26")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR08"
 			(at 69.85 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -6977,7 +6977,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6995,7 +6995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18605d19-768c-42e9-a363-7fe682dcdd0c")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR02"
 			(at 41.91 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -7053,7 +7053,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -7070,7 +7070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a5d2653-9d8e-4607-a1dd-28eed2a8cfa1")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR021"
 			(at 201.93 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7128,7 +7128,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7146,7 +7146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2190c041-ed47-4899-812c-c977b1cec145")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR012"
 			(at 96.52 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -7204,7 +7204,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -7452,7 +7452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "288827f9-eb4a-4cdf-82f4-f76a0b60cf9e")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR030"
 			(at 387.35 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7510,7 +7510,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7974,7 +7974,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31569a31-fcf2-4461-a3ba-3e3ef5e873ec")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR024"
 			(at 218.44 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8032,7 +8032,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -8050,7 +8050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32c2f4d2-4052-4917-b060-2d68a68d5f43")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR011"
 			(at 92.71 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -8108,7 +8108,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -8413,7 +8413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cadf36d-4499-49bb-84be-b9b331dfb10b")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR023"
 			(at 215.9 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8471,7 +8471,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -8487,7 +8487,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5424bf0c-0dea-42fe-8f58-d1c16fde1d9e")
 		(property "Reference" "J2"
 			(at 320.294 139.446 0)
@@ -8786,7 +8786,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5630e32e-beb1-46c4-90a1-555ec719446f")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR09"
 			(at 72.39 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8844,7 +8844,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -8861,7 +8861,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e994653-c45a-40f0-b054-17790c0d3ab9")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR028"
 			(at 350.52 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8919,7 +8919,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8937,7 +8937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63fdbebd-69d6-42b9-a412-a122db275dad")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR05"
 			(at 50.8 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8995,7 +8995,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -9168,7 +9168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "717c5f1d-17cb-413d-8029-bbb7d5ed5a19")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR019"
 			(at 191.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9226,7 +9226,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9606,7 +9606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85d2bbac-380c-4d21-8b39-aab9390cf1b9")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR027"
 			(at 336.55 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9664,7 +9664,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9681,7 +9681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "882b6d32-087c-4797-969b-94bcbe7236c7")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR020"
 			(at 191.77 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9739,7 +9739,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9756,7 +9756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ca2b13f-7aa5-439f-8ce1-492218de5216")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR029"
 			(at 387.35 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9814,7 +9814,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -10278,7 +10278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c32bd21-13a0-46ee-9266-aec7f1e884e7")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR013"
 			(at 110.49 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10336,7 +10336,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10498,7 +10498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0f7d33e-3e79-468e-8470-3377fc28011d")
-		(property "Reference" "#FLG"
+		(property "Reference" "#FLG02"
 			(at 69.85 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -10556,7 +10556,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#FLG")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -10649,7 +10649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7774e78-c90c-4ba7-aba4-cddce6f33061")
-		(property "Reference" "#FLG"
+		(property "Reference" "#FLG01"
 			(at 41.91 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -10707,7 +10707,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#FLG")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -10961,7 +10961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2cdce8d-ef05-4a99-b996-dec1323a6ac5")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR07"
 			(at 50.8 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -11019,7 +11019,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -11037,7 +11037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b382269b-33d7-41fa-9096-c7bb0f3cee9c")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR03"
 			(at 44.45 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11095,7 +11095,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -11695,7 +11695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5ff0717-2a52-46e0-b42c-557591b931e7")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR018"
 			(at 152.4 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11753,7 +11753,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -11915,7 +11915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cab8eac9-17c5-4ff5-a233-642a854e38f7")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR017"
 			(at 152.4 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -11973,7 +11973,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -11991,7 +11991,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cab9d9a2-9a2f-4c98-9d95-e884914346b9")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR01"
 			(at 34.29 137.795 0)
 			(hide yes)
 			(show_name no)
@@ -12049,7 +12049,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -12210,7 +12210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d19b7758-1398-44d1-8527-d826d95cb2e5")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR025"
 			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12268,7 +12268,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -12286,7 +12286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3f11624-ebdc-404c-99c2-592032aae27d")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR06"
 			(at 50.8 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -12344,7 +12344,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -12794,7 +12794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee559a93-eab8-44cc-bd29-22c0239a5021")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR016"
 			(at 148.59 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12852,7 +12852,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -13233,7 +13233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd1f72b0-4dda-4a6e-a939-5f1e11bcbb93")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR022"
 			(at 201.93 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13291,7 +13291,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -13309,7 +13309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd315148-cd4f-4b02-998c-14a2694009d2")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR026"
 			(at 336.55 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -13367,7 +13367,7 @@
 		(instances
 			(project "ultra-fast-gate-driver"
 				(path "/ae3ac88c-4adb-4982-9cca-c2bd58f2d232"
-					(reference "#PWR")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
